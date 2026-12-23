@@ -1,0 +1,17 @@
+name: Verify array exercises
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run six exercises
+        run: |
+          node homework/task1.js
+          node homework/task2.js
+          node homework/task3.js
+          node homework/task4.js
+          node homework/task5.js
+          node homework/task6.js
